@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.MiApp"
+        parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Añadido: con edge-to-edge (Android 15+) la barra de estado es transparente;
+             así sus iconos salen oscuros sobre el fondo claro (y claros en modo oscuro). -->
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+    </style>
+</resources>

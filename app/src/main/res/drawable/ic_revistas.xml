@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono del menú lateral (Revistas UTEQ). NavigationView lo tiñe según el estado. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M12,6.5C10,5 6.5,4.5 3,5V19C6.5,18.5 10,19 12,20.5C14,19 17.5,18.5 21,19V5C17.5,4.5 14,5 12,6.5Z M12,6.5V20.5" />
+</vector>
